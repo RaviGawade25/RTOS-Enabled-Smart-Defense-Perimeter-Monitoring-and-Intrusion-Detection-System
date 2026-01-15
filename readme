@@ -1,0 +1,89 @@
+## Smart Defense Perimeter Monitoring System (RTOS + LPC1768)
+
+A real-time embedded security system designed for defense and restricted zones using the LPC1768 ARM Cortex-M3 microcontroller and RTX RTOS.
+
+---
+
+##🚀 Project Overview
+
+This system performs continuous perimeter surveillance using:
+- Ultrasonic radar-based intrusion detection
+- Gas-based fire/combustion detection
+- RTOS-driven multitasking for deterministic response
+- Emergency interrupt-based manual reset
+
+Designed to demonstrate **real-time embedded system design**, **sensor fusion**, and **RTOS task synchronization**.
+
+---
+
+##🔧 Hardware Used
+
+- LPC1768 (ARM Cortex-M3)
+- HC-SR04 Ultrasonic Sensor (×2)
+- MQ-2 / MQ-6 Gas Sensor
+- MG995 Servo Motor
+- Buzzer, LED
+- Push-button (External Interrupt)
+
+---
+
+##🧠 Software Stack
+
+- Keil uVision 5
+- RTX RTOS
+- Embedded C
+- ARM CMSIS
+
+---
+
+##📌 RTOS Task Architecture
+
+| Task | Function |
+|----|----|
+| Ultrasonic Task | Measures distance and detects intrusion |
+| Gas Sensor Task | Detects combustion/fire |
+| Control Task | Sensor fusion, alert logic |
+| External Interrupt | Emergency reset |
+
+---
+
+##⚙️ System Logic
+
+- Servo rotates ultrasonic sensors to create radar sweep
+- RTOS schedules sensor tasks independently
+- Sensor fusion determines SAFE / DANGER state
+- Buzzer & LED activate on threat detection
+- Emergency button overrides system instantly
+
+---
+
+##🧪 Results
+
+- Reliable intrusion detection within threshold range
+- Accurate gas/fire detection
+- No task starvation under RTOS scheduling
+- Immediate response to emergency interrupt
+
+---
+
+##🔮 Future Enhancements
+
+- Wireless monitoring (LoRa / GSM)
+- Camera integration
+- Cloud-based data logging
+- AI-based threat classification
+
+---
+
+##👨‍💻 Authors
+- Ravi A. Gawade  
+
+---
+
+##📚 References
+
+- NXP LPC1768 User Manual  
+- ARM Cortex-M3 TRM  
+- Keil RTX Documentation  
+- HC-SR04 Datasheet  
+- MQ Gas Sensor Datasheet
